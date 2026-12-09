@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — unreleased
+
+- New hand drawn mod icon.
+
 ## 0.2.0 — 2026-11-04
 
 Requires Critfall 0.2.19 or newer.
