@@ -1,6 +1,11 @@
 # Changelog
 
-## 0.2.0 — 2026-10-20
+## 0.2.1 — 2026-12-14
+
+- A player guide for new players, in `docs/player-guide.md` and on modroll.studio.
+- New hand drawn mod icon.
+
+## 0.2.0 — 2026-11-04
 
 Requires Critfall 0.2.19 or newer.
 

@@ -6,6 +6,8 @@ dice. A headless rider on a black horse comes at midnight in October, with a rus
 Before he was an executioner's ghost, he was a father. He was the town's headsman, and in the evenings he made sweets for
 his children. Then the town took his head on his own block, and now he rides at midnight with it burning in his hand.
 
+New to the Headless Horseman? Read the [player guide](docs/player-guide.md).
+
 ## The fight
 
 - His sword hits add fire damage while he has his head. Armor makes him miss more but doesn't soften a hit.

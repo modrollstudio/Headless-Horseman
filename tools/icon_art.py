@@ -1,9 +1,6 @@
-"""Draws the mod icon in the Critfall family's pixel style: a 16x16 sprite with a dark outline on a framed panel.
-Writes branding/horseman-logo.svg, PNGs at 64, 128, 256 and 512 in branding/, and the 128 one as the mod's logo.png.
-Run from the repo root with Python 3; the PNGs are rendered with rsvg-convert, like the other family icons."""
+"""Draws the generated icon the banner uses, in the Critfall family's pixel style: a 16x16 sprite with a dark outline
+on a framed panel. Writes branding/horseman-logo.svg. Run from the repo root with Python 3."""
 import os
-import shutil
-import subprocess
 
 # 16x16 sprite: the carved head as it looks in game, with a leaning flame, a smaller tongue and the stem on top.
 # One character per pixel, see COLOURS.
@@ -71,13 +68,8 @@ def svg():
 
 def main():
     os.makedirs(BRANDING, exist_ok=True)
-    path = BRANDING + 'horseman-logo.svg'
-    with open(path, 'w') as f:
+    with open(BRANDING + 'horseman-logo.svg', 'w') as f:
         f.write(svg())
-    for size in (64, 128, 256, 512):
-        subprocess.run(['rsvg-convert', '-w', str(size), '-h', str(size), '-o',
-                        BRANDING + 'horseman-icon-%d.png' % size, path], check=True)
-    shutil.copy(BRANDING + 'horseman-icon-128.png', 'common/src/main/resources/logo.png')
 
 
 if __name__ == '__main__':

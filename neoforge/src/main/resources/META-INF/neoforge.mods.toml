@@ -11,6 +11,7 @@ description = '''${mod_description}'''
 authors = "${mod_authors}"
 displayURL = "https://modroll.studio"
 logoFile = "logo.png"
+logoBlur = false
 
 [[mixins]]
 config = "critfall_horseman.mixins.json"
