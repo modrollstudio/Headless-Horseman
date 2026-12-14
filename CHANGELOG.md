@@ -2,6 +2,7 @@
 
 ## 0.2.1 — unreleased
 
+- A player guide for new players, in `docs/player-guide.md` and on modroll.studio.
 - New hand drawn mod icon.
 
 ## 0.2.0 — 2026-11-04
