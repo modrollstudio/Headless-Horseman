@@ -85,7 +85,7 @@ public final class Lantern {
         return player.getItemBySlot(EquipmentSlot.HEAD).is(HorsemanItems.HORSEMAN_HEAD);
     }
 
-    /** The light key: switches the worn head's light. */
+    /** The light key: toggles the worn head's light. Only the sound is throttled, so a spammed key still toggles but can't machine gun the sound. */
     public static void switchLight(ServerPlayer player) {
         if (!wears(player) || !lightAllowed()) {
             return;
@@ -93,6 +93,13 @@ public final class Lantern {
         ItemStack head = player.getItemBySlot(EquipmentSlot.HEAD);
         boolean lit = !isLit(head);
         setLit(head, lit);
+        if (player.getCooldowns().isOnCooldown(HorsemanItems.HORSEMAN_HEAD)) {
+            return;
+        }
+        int cooldown = ItemStats.of(player.serverLevel(), "horseman_head").integer("light_sound_cooldown_ticks", 4, 0);
+        if (cooldown > 0) {
+            player.getCooldowns().addCooldown(HorsemanItems.HORSEMAN_HEAD, cooldown);
+        }
         player.level()
                 .playSound(
                         null,

@@ -2,5 +2,6 @@
   "breath_dc": 13,
   "breath_damage": "3d6",
   "breath_range": 5,
-  "breath_degrees": 53
+  "breath_degrees": 53,
+  "light_sound_cooldown_ticks": 4
 }
