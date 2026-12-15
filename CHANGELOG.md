@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 — 2026-12-15
+
+- A spammed light key no longer plays the lantern's sound on every press: the sound waits `light_sound_cooldown_ticks`
+  (4) between plays, in `item_stats/horseman_head.json`. The light still switches on every press.
+
 ## 0.2.1 — 2026-12-14
 
 - A player guide for new players, in `docs/player-guide.md` and on modroll.studio.

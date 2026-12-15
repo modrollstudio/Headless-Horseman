@@ -85,7 +85,7 @@ public final class Lantern {
         return player.getItemBySlot(EquipmentSlot.HEAD).is(HorsemanItems.HORSEMAN_HEAD);
     }
 
-    /** The light key: toggles the worn head's light. Only the sound is throttled, so a spammed key still toggles but can't machine gun the sound. */
+    /** Every press switches the light; the cooldown only keeps a spammed key from machine gunning the sound. */
     public static void switchLight(ServerPlayer player) {
         if (!wears(player) || !lightAllowed()) {
             return;
